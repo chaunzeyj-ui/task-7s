@@ -1,0 +1,28 @@
+#home{
+    height: 100vh;
+    background: linear-gradient(to right, #cc561e, #fff00f
+    );
+}
+#skills{
+    margin-top: 70px;
+}
+
+.icons{
+    text-align: center;
+
+
+
+}
+.icons a{
+    text-decoration: none;
+    margin-right: 20px;
+}
+.fa-brands.fa-facebook{
+    color: blue;
+}
+.fa-brands.fa-instagram{
+    color: pink;
+}
+.fa-solid.fa-phone{
+    text-align: center;
+}
